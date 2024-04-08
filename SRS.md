@@ -1,3 +1,13 @@
+# Software Requirements Specification <br/>for <br/>Airplane Ticket Management System
+**Prepared by** <br/>
+Mubasshir Sadat - 2212468642 <br/>
+Mazharul Islam Khan - 2212389042 <br/>
+Minhazur Rahman - 2211255042 <br/>
+Md. Tohedul Anwar Rakib - 2211812042 <br/>
+<br/>
+**North South University <br/>**
+**Software Engineering (CSE - 327) <br/>**
+**8 April 2024**
 # Introduction
 ## Purpose
 The Airplane Ticket Management System aims to provide an efficient platform for managing airline ticket bookings, reservations, cancellations, and passenger information. This system caters to both passengers and airline staff, streamlining the ticketing process and enhancing the overall travel experience.

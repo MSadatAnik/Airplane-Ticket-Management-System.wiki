@@ -1,7 +1,7 @@
-**Date/Location:**  04-April-2024, Discord <br/>
+**Date/Location:**  05-April-2024, Discord <br/>
 **Attendees:** Mubasshir Sadat (MS), Mazharul Islam Khan (MI), Minhazur Rahman (MR), Md. Tohedul Anwar Rakib (TA) <br/>
-**Start Time:** 11.00pm <br/>
-**End Time:** 12.10pm 
+**Start Time:** 02.30pm <br/>
+**End Time:** 04.30pm 
 
 # Decisions
 HTML, CSS and PHP Programming Language is selected for the project.

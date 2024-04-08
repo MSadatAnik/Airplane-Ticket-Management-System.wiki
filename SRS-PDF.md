@@ -1,1 +1,0 @@
-[CSE327_Software_Requirements_Specification_layout update 1.pdf](https://github.com/MSadatAnik/Airplane-Ticket-Management-System/files/14906164/CSE327_Software_Requirements_Specification_layout.update.1.pdf)

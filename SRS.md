@@ -8,6 +8,11 @@ Md. Tohedul Anwar Rakib - 2211812042 <br/>
 **North South University <br/>**
 **Software Engineering (CSE - 327) <br/>**
 **8 April 2024**
+# Revision History
+| Revision  |    Date    |        Author       | Description |
+| --------- | ---------- | ------------------- | ----------- |
+|    1.0    | 07.04.2024 |   Minhazur Rahman   |             |
+|    2.0    | 07.04.2024 | Mazharul Islam Khan |             |
 # Introduction
 ## Purpose
 The Airplane Ticket Management System aims to provide an efficient platform for managing airline ticket bookings, reservations, cancellations, and passenger information. This system caters to both passengers and airline staff, streamlining the ticketing process and enhancing the overall travel experience.

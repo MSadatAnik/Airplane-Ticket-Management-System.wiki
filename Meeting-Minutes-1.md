@@ -1,0 +1,15 @@
+**Date/Location:**  04-April-2024, Discord <br/>
+**Attendees:** Mubasshir Sadat (MS), Mazharul Islam Khan (MI), Minhazur Rahman (MR), Md. Tohedul Anwar Rakib (TA) <br/>
+**Start Time:** 11.00pm <br/>
+**End Time:** 12.10pm 
+
+# Decisions
+HTML, CSS and PHP Programming Language is selected for the project.
+# Actions
+* Research about at least two coding standards.
+* Come up with at least one Documentation Tool (two if possible).
+
+|           Action          | Allocated team member(s) | Second Header |
+|           ------          |         ------           | ------------- |
+| Research Coding Standards |          MR,TA           |  08-04-2024   |
+|    Documentation Tool     |          MS,MI           |  08-04-2024   |

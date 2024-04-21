@@ -1,7 +1,7 @@
 **Date/Location:**  20-April-2024, Discord <br/>
 **Attendees:** Mubasshir Sadat (MS), Mazharul Islam Khan (MI), Minhazur Rahman (MR), Md. Tohedul Anwar Rakib (TA) <br/>
-**Start Time:** 03.30pm <br/>
-**End Time:** 04.00pm 
+**Start Time:** 04.30pm <br/>
+**End Time:** 05.00pm 
 
 # Decisions
 * ”Draw.io” is selected to create the Use Case Diagram and Class diagram. 

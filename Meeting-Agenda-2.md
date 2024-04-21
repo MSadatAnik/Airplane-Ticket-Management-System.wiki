@@ -14,5 +14,6 @@
 
 ## General Items
 
-- Allocate one/two team members to making the Use case Diagram and Extended Use Case Diagram .
-- Allocate one/two team members to making the Class Diagram and UI .
+- Allocate one/two team members to make the Use case Diagram and Extended Use Case Diagram .
+- Allocate one/two team members to make the Class Diagram. 
+- Allocate one/two team members to make the UI.

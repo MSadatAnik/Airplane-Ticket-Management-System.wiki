@@ -4,11 +4,13 @@
 Followed the steps shown in the YouTube Video below (Link Given): 
 [Youtube_link](https://youtu.be/4121K5bI2C0?si=WCIqxs15Y79sIAAT)
 
-## Source Code Documentation Example:
+# Source Code Documentation Example:
+`   
+  
+<php   
+  
+class TestClass{  
 
-`
-<php  
-class TestClass{
       private $names;
       private $actions;
 
@@ -30,5 +32,5 @@ class TestClass{
       public function getName($prefix){
              return $prefix.$this -> name[0];
       }
-}
+}  
 `

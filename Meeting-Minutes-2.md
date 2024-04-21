@@ -14,8 +14,8 @@
 |           Action          | Allocated team member(s) | Dead Line |
 |           ------          |         ------           | ------------- |
 | Use Case Diagram |          MR,MI           |  22-04-2024   |
-| Class Diagram     |          MS           |  22-04-2024   |
-| Extended Use Case |          MI,MS,MR           |  22-04-2024   |
-| Draft UI Design |                     |  22-04-2024   |
+| Class Diagram     |          MS,TA           |  22-04-2024   |
+| Extended Use Case |          MI,MS,MR,TA           |  22-04-2024   |
+| Draft UI Design |               MS,TA,MI,MR      |  22-04-2024   |
 
 

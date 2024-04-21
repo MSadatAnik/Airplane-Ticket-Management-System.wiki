@@ -1,16 +1,18 @@
-# Meeting Agenda 
-Date/Location: 19-April-2024 at 03:30 in Discord
-Information Updates/Reminders
+# Meeting Agenda
 
-# Decisions Needed
-================
-* Decision about the making Use Case Diagram . 
-* Decision about the making extended Use Case Diagram . 
-* Decision about the making Class Diagram. 
-* Decision about the making UI . 
-General Items
-=============
-* Allocate one/two team members to create Use case and extended Use case diagram. 
-* Allocate one/two team members to create Class Diagram.
-* Allocate one/two team members to create UI.
+## Date/Location
+- **Date:** 19-April-2024
+- **Time:** 03:00 PM
+- **Location:** Discord
 
+
+## Decisions Needed
+- Decision about making the Use case Diagram.
+- Decision about making the Extended Use case Diagram.
+- Decision about making the Class Diagram.
+- Decision about making the UI.
+
+## General Items
+
+- Allocate one/two team members to making the Use case Diagram and Extended Use Case Diagram .
+- Allocate one/two team members to making the Class Diagram and UI .

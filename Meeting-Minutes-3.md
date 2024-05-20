@@ -1,7 +1,7 @@
-**Date/Location:**  20-April-2024, Discord <br/>
+**Date/Location:**  20-May-2024, Discord <br/>
 **Attendees:** Mubasshir Sadat (MS), Mazharul Islam Khan (MI), Minhazur Rahman (MR), Md. Tohedul Anwar Rakib (TA) <br/>
-**Start Time:** 04.30pm <br/>
-**End Time:** 05.00pm 
+**Start Time:** 09.30pm <br/>
+**End Time:** 10.30pm 
 
 # Decisions
 * Creating Database and Coding Implementations. 
@@ -13,6 +13,6 @@
 
 |           Action          | Allocated team member(s) | Dead Line |
 |           ------          |         ------           | ------------- |
-| Complete Creating Database |          MR,MI,MS           |  24-05-2024   |
-| Complete linking the Database with PHP    |          MR,MI,MS         |  24-05-2024   |
-| Complete Code Implementation |          MI,MS,MR,TA           |  24-04-2024   |
+| Complete Creating Database |          MR,MI,MS           |  22-05-2024   |
+| Complete linking the Database with PHP    |          MR,MI,MS         |  22-05-2024   |
+| Complete Code Implementation |          MI,MS,MR,TA           |  22-05-2024   |

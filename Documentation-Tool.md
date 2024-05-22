@@ -61,3 +61,6 @@ Execute phpDocumentor to generate the documentation.
 
 
 By default, phpDocumentor will look for source files in the current directory and output the documentation in the output directory.
+
+## An example:
+![Screenshot 2024-05-22 144051](https://github.com/MSadatAnik/Airplane-Ticket-Management-System/assets/166118127/b61d7050-2120-4036-9c1a-e6021c8bf50b)

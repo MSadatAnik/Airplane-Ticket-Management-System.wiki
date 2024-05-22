@@ -33,8 +33,8 @@ Open Notepad or another text editor.
 * Create the Batch File:
 Add the following content to the text file:
 
-@echo off
-php "C:\phpDocumentor\phpDocumentor.phar" %*
+`@echo off`
+`php "C:\phpDocumentor\phpDocumentor.phar" %*`
 
 
 Save the file as phpdoc.bat in a directory that's included in your system's PATH (e.g., C:\phpDocumentor).

@@ -12,6 +12,9 @@ A test suite is a collection of test cases, test suites, or both. It is used to 
 ## Text Runner
 A test runner is a component which orchestrates the execution of tests and provides the outcome to the user. The runner may use a graphical interface, a textual interface, or return a special value to indicate the results of executing the tests.
 
+## Basic Example
+Let's create a simple calculator class and write unit tests for its methods.
+
 ## PHPUnit Installation
 
 To install PHPUnit, you typically use Composer, the dependency manager for PHP. Here are the steps to install PHPUnit using Composer:

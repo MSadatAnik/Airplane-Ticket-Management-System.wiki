@@ -6,6 +6,9 @@ PHPUnit is a unit testing framework for PHP that is inspired by JUnit. It suppor
 ## Text Fixture
 A test fixture represents the preparation needed to perform one or more tests, and any associated cleanup actions. This may involve, for example, creating temporary or proxy databases, directories, or starting a server process.
 
+## Text Suite
+A test suite is a collection of test cases, test suites, or both. It is used to aggregate tests that should be executed together.
+
 ## PHPUnit Installation
 
 To install PHPUnit, you typically use Composer, the dependency manager for PHP. Here are the steps to install PHPUnit using Composer:

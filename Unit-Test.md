@@ -1,0 +1,37 @@
+# Tool Used: PHPUnit
+
+## PHPUnit Installation
+
+To install PHPUnit, you typically use Composer, the dependency manager for PHP. Here are the steps to install PHPUnit using Composer:
+
+1. **Install Composer**: If you haven't already installed Composer, you can do so by following the instructions on the [Composer website](https://getcomposer.org/download/).
+
+2. **Create a `composer.json` file (optional)**: If you haven't already set up a `composer.json` file for your project, create one in the root directory of your project. This file specifies the dependencies for your project. If you already have a `composer.json` file, you can skip this step.
+
+    ```json
+    {
+        "require-dev": {
+            "phpunit/phpunit": "^9.0"
+        }
+    }
+    ```
+
+    This `composer.json` file specifies that PHPUnit is a development dependency (`require-dev`), and it should install version 9 or higher (`^9.0`) of PHPUnit.
+
+3. **Install PHPUnit**: Run the following command in your terminal or command prompt in the root directory of your project:
+
+    ```bash
+    composer require --dev phpunit/phpunit
+    ```
+
+    This command tells Composer to install PHPUnit as a development dependency for your project.
+
+4. **Verify PHPUnit installation**: After installation, you can verify that PHPUnit is installed correctly by running the following command:
+
+    ```bash
+    ./vendor/bin/phpunit --version
+    ```
+
+    This command should output the version of PHPUnit you installed.
+
+That's it! PHPUnit is now installed and ready to use in your PHP project. You can start writing tests using PHPUnit.

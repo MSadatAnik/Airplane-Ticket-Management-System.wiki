@@ -1,8 +1,8 @@
 # Tool Used: PHPUnit
 
-##Overview 
-
+## Overview 
 PHPUnit is a unit testing framework for PHP that is inspired by JUnit. It supports test automation, sharing of setup and teardown code, aggregation of tests into collections, and independence of the tests from the reporting framework. PHPUnit helps ensure that individual units of code (e.g., functions, classes) work as expected.
+
 ## PHPUnit Installation
 
 To install PHPUnit, you typically use Composer, the dependency manager for PHP. Here are the steps to install PHPUnit using Composer:
